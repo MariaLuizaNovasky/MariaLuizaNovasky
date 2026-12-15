@@ -24,7 +24,7 @@
 
 ## 🙋‍♀️ Sobre mim
 
-- 🎓 Cursando **Sistemas de Informação** na Uniasselvi · Entra21 C# (480h) e Senai (800h)
+- 🎓 Concluí o Entra21 em C# (480h) em 2022 e o curso de Informática Básica do SENAI (800h) em 2019, que foi minha porta de entrada na tecnologia.
 - 📫 Contato por [LinkedIn](https://linkedin.com/in/marialuizanovasky) ou [novaskym@gmail.com](mailto:novaskym@gmail.com)
 
 ---
