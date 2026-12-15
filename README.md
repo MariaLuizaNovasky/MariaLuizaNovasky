@@ -1,7 +1,7 @@
 <h1 align="center">Olá 👋, eu sou a Maria Luiza</h1>
 
 <p align="center">
-  <strong>Analista de Relacionamento</strong>
+  <strong>Analista de Relacionamento</strong> | 
   Estudante de Bacharelado em Sistemas de Informação — Blumenau, SC — Brasil 🇧🇷
 </p>
 
