@@ -24,10 +24,6 @@
 
 ## 🙋‍♀️ Sobre mim
 
-- 💬 Três anos em atendimento e gestão documental, de estagiária a **supervisora de uma equipe de 5 a 10 pessoas**
-- 🤖 Levo a leitura do atendimento real para **agentes conversacionais**: prompts, fluxos de mensagem e revisão de respostas
-- 🏥 Construindo o **Agenda Saúde**, sistema de agendamento clínico full-stack em TypeScript, com fila de atendimento em tempo real
-- ♿ Mantenho o **Accessibility Way**, projeto de travessia acessível para pedestres com dificuldade de locomoção
 - 🎓 Cursando **Sistemas de Informação** na Uniasselvi · Entra21 C# (480h) e Senai (800h)
 - 📫 Contato por [LinkedIn](https://linkedin.com/in/marialuizanovasky) ou [novaskym@gmail.com](mailto:novaskym@gmail.com)
 
