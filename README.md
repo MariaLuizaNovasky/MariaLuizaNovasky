@@ -77,19 +77,5 @@
 | **Agenda Saúde** | Agendamento e gestão de atendimento clínico, com fila em tempo real e sete perfis de acesso | React · TypeScript · Node · Express · PostgreSQL | [No ar](https://agenda-saude-web.onrender.com) · [Código](https://github.com/MariaLuizaNovasky/Agenda-Saude) |
 | **Sistema de RH** | Cadastro de colaboradores, ponto e folha de pagamento | Java · Swing · JDBC · PostgreSQL | [No ar](https://sistema-rh-lime.vercel.app) · [Código](https://github.com/MariaLuizaNovasky/SistemaRH) |
 | **Accessibility Way** | Cartão de travessia para pedestres com dificuldade de locomoção, com simulação de semáforo no navegador | ASP.NET Core MVC · .NET 10 · Docker | [No ar](https://accessibility-way.onrender.com) · [Código](https://github.com/MariaLuizaNovasky/AcessibilityWay) |
-| **Portfólio** | Meu portfólio, em dossiê vintage | React · TypeScript · Vite | [No ar](https://portifolio-ox40.onrender.com/) · [Código](https://github.com/MariaLuizaNovasky/portifolio) |
+| **Portfólio** | Meu portfólio | React · TypeScript · Vite | [No ar](https://portifolio-ox40.onrender.com/) · [Código](https://github.com/MariaLuizaNovasky/portifolio) |
 
----
-
-## 📊 GitHub
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=MariaLuizaNovasky&show_icons=true&hide_border=true&title_color=3B2317&icon_color=8C6239&text_color=4A3122&bg_color=FBF6E7" alt="Estatísticas do GitHub">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MariaLuizaNovasky&layout=compact&hide_border=true&title_color=3B2317&text_color=4A3122&bg_color=FBF6E7" alt="Linguagens mais usadas">
-</p>
-
----
-
-<p align="center">
-  <sub>Aberta a vagas em atendimento, relacionamento e operação de agentes conversacionais de IA.</sub>
-</p>
